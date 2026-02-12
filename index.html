@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Janarithik Saravanan - Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar">
+<div class="nav-container">
+<div class="nav-logo">
+<span class="logo-text">Janarithik</span>
+</div>
+<input type="checkbox" id="menu-toggle">
+<ul class="nav-menu">
+<li><a href="#home" class="nav-link">Home</a></li>
+<li><a href="#about" class="nav-link">About</a></li>
+<li><a href="#skills" class="nav-link">Skills</a></li>
+<li><a href="#projects" class="nav-link">Projects</a></li>
+<li><a href="#contact" class="nav-link">Contact</a></li>
+</ul>
+<label for="menu-toggle" class="hamburger">
+<span></span>
+<span></span>
+<span></span>
+</label>
+</div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+<div class="hero-container">
+<div class="hero-content">
+<div class="hero-text">
+<span class="greeting">Hello, I'm</span>
+<h1 class="hero-name">Janarithik Saravanan</h1>
+<h2 class="hero-title">Computer Science Student & Future Developer</h2>
+<p class="hero-description">
+Passionate about technology, coding, and creating innovative solutions.
+Currently pursuing Computer Science Engineering at Bannari Amman Institute of Technology.
+</p>
+<div class="hero-buttons">
+<a href="#projects" class="btn btn-primary">View My Work</a>
+<a href="#contact" class="btn btn-secondary">Get In Touch</a>
+</div>
+</div>
+<div class="hero-image">
+<div class="image-container">
+<img src="rithu.jpg" alt="Janarithik Saravanan" id="profile-image">
+<div class="image-overlay"></div>
+</div>
+</div>
+</div>
+<div class="scroll-indicator">
+<span>Scroll Down</span>
+<i class="fas fa-arrow-down"></i>
+</div>
+</div>
+<div class="particles" id="particles"></div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+<div class="container">
+<div class="section-header">
+<h2 class="section-title">About Me</h2>
+<p class="section-subtitle">Get to know me better</p>
+</div>
+<div class="about-content">
+<div class="about-text">
+<h3>Who Am I?</h3>
+<p>
+I'm Janarithik Saravanan, a first-year Computer Science Engineering student at
+Bannari Amman Institute of Technology. I completed my higher secondary education
+at URC Palaniammal Matric Higher Secondary School with excellent grades.
+</p>
+<p>
+I'm passionate about programming, web development, and emerging technologies.
+My goal is to become a skilled software developer and contribute to innovative
+tech solutions that make a positive impact.
+</p>
+<div class="about-stats">
+<div class="stat-item">
+<span class="stat-number">1st</span>
+<span class="stat-label">Year Student</span>
+</div>
+<div class="stat-item">
+<span class="stat-number">5+</span>
+<span class="stat-label">Projects</span>
+</div>
+<div class="stat-item">
+<span class="stat-number">3+</span>
+<span class="stat-label">Languages</span>
+</div>
+</div>
+</div>
+<div class="about-info">
+<h3>Personal Info</h3>
+<div class="info-grid">
+<div class="info-item">
+<i class="fas fa-user"></i>
+<span>Name: Janarithik Saravanan</span>
+</div>
+<div class="info-item">
+<i class="fas fa-envelope"></i>
+<span>Email: janarithiksaravanan@gmail.com</span>
+</div>
+<div class="info-item">
+<i class="fas fa-phone"></i>
+<span>Phone: +91 8807771920</span>
+</div>
+<div class="info-item">
+<i class="fas fa-graduation-cap"></i>
+<span>College: Bannari Amman Institute of Technology</span>
+</div>
+<div class="info-item">
+<i class="fas fa-school"></i>
+<span>School: URC Palaniammal Matric Higher Secondary School</span>
+</div>
+<div class="info-item">
+<i class="fas fa-code"></i>
+<span>Major: Computer Science Engineering</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills">
+<div class="container">
+<div class="section-header">
+<h2 class="section-title">Skills & Technologies</h2>
+<p class="section-subtitle">My technical expertise</p>
+</div>
+<div class="skills-container">
+<div class="skill-category">
+<h3>Programming Languages</h3>
+<div class="skills-grid">
+<div class="skill-item">
+<i class="fab fa-python"></i>
+<span>Python</span>
+<div class="skill-bar">
+<div class="skill-progress" data-width="85"></div>
+</div>
+</div>
+<div class="skill-item">
+<i class="fab fa-java"></i>
+<span>Java</span>
+<div class="skill-bar">
+<div class="skill-progress" data-width="75"></div>
+</div>
+</div>
+<div class="skill-item">
+<i class="fab fa-js-square"></i>
+<span>JavaScript</span>
+<div class="skill-bar">
+<div class="skill-progress" data-width="70"></div>
+</div>
+</div>
+<div class="skill-item">
+<i class="fab fa-cuttlefish"></i>
+<span>C/C++</span>
+<div class="skill-bar">
+<div class="skill-progress" data-width="80"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="skill-category">
+<h3>Web Technologies</h3>
+<div class="skills-grid">
+<div class="skill-item">
+<i class="fab fa-html5"></i>
+<span>HTML5</span>
+<div class="skill-bar">
+<div class="skill-progress" data-width="90"></div>
+</div>
+</div>
+<div class="skill-item">
+<i class="fab fa-css3-alt"></i>
+<span>CSS3</span>
+<div class="skill-bar">
+<div class="skill-progress" data-width="85"></div>
+</div>
+</div>
+<div class="skill-item">
+<i class="fab fa-react"></i>
+<span>React (Learning)</span>
+<div class="skill-bar">
+<div class="skill-progress" data-width="60"></div>
+</div>
+</div>
+<div class="skill-item">
+<i class="fab fa-bootstrap"></i>
+<span>Bootstrap</span>
+<div class="skill-bar">
+<div class="skill-progress" data-width="75"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="skill-category">
+<h3>Tools & Others</h3>
+<div class="skills-grid">
+<div class="skill-item">
+<i class="fab fa-git-alt"></i>
+<span>Git/GitHub</span>
+<div class="skill-bar">
+<div class="skill-progress" data-width="70"></div>
+</div>
+</div>
+<div class="skill-item">
+<i class="fas fa-database"></i>
+<span>MySQL</span>
+<div class="skill-bar">
+<div class="skill-progress" data-width="65"></div>
+</div>
+</div>
+<div class="skill-item">
+<i class="fab fa-linux"></i>
+<span>Linux</span>
+<div class="skill-bar">
+<div class="skill-progress" data-width="60"></div>
+</div>
+</div>
+<div class="skill-item">
+<i class="fas fa-code"></i>
+<span>VS Code</span>
+<div class="skill-bar">
+<div class="skill-progress" data-width="85"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+<div class="container">
+<div class="section-header">
+<h2 class="section-title">My Projects</h2>
+<p class="section-subtitle">Some of my recent work</p>
+</div>
+<div class="projects-grid">
+<div class="project-card">
+<div class="project-header">
+<div class="project-icon">
+<i class="fas fa-calculator"></i>
+</div>
+<div class="project-links">
+<a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+<a href="#" class="project-link"><i class="fab fa-github"></i></a>
+</div>
+</div>
+<div class="project-info">
+<h3>Scientific Calculator</h3>
+<p>A fully functional scientific calculator built with HTML, CSS, and JavaScript featuring basic and advanced mathematical operations with a modern and intuitive user interface.</p>
+<div class="project-tech">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+</div>
+</div>
+</div>
+
+<div class="project-card">
+<div class="project-header">
+<div class="project-icon">
+<i class="fas fa-tasks"></i>
+</div>
+<div class="project-links">
+<a href="#" class="project-link"><i class="fas fa-eye"></i></a>
+<a href="#" class="project-link"><i class="fab fa-github"></i></a>
+</div>
+</div>
+<div class="project-info">
+<h3>Task Management App</h3>
+<p>A responsive task management application with features like add, edit, delete tasks, priority levels, and local storage for data persistence across browser sessions.</p>
+<div class="project-tech">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>LocalStorage</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+<div class="container">
+<div class="section-header">
+<h2 class="section-title">Get In Touch</h2>
+<p class="section-subtitle">Let's connect and collaborate</p>
+</div>
+<div class="contact-content">
+<div class="contact-info">
+<h3>Let's Talk</h3>
+<p>I'm always open to discussing new opportunities, interesting projects, or just having a chat about technology and programming.</p>
+<div class="contact-items">
+<div class="contact-item">
+<div class="contact-icon">
+<i class="fas fa-envelope"></i>
+</div>
+<div class="contact-details">
+<h4>Email</h4>
+<p>janarithiksaravanan@gmail.com</p>
+</div>
+</div>
+<div class="contact-item">
+<div class="contact-icon">
+<i class="fas fa-phone"></i>
+</div>
+<div class="contact-details">
+<h4>Phone</h4>
+<p>+91 8807771920</p>
+</div>
+</div>
+<div class="contact-item">
+<div class="contact-icon">
+<i class="fas fa-map-marker-alt"></i>
+</div>
+<div class="contact-details">
+<h4>Location</h4>
+<p>Tamil Nadu, India</p>
+</div>
+</div>
+</div>
+<div class="social-links">
+<h4>Follow Me</h4>
+<div class="social-icons">
+<a href="#" class="social-link"><i class="fab fa-github"></i></a>
+<a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+<a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+<a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+</div>
+</div>
+</div>
+<div class="contact-form">
+<h3>Send Message</h3>
+<form>
+<div class="form-group">
+<input type="text" placeholder="Your Name" required>
+</div>
+<div class="form-group">
+<input type="email" placeholder="Your Email" required>
+</div>
+<div class="form-group">
+<input type="text" placeholder="Subject" required>
+</div>
+<div class="form-group">
+<textarea placeholder="Your Message" rows="6" required></textarea>
+</div>
+<button type="submit" class="btn btn-primary">Send Message</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+<div class="container">
+<div class="footer-content">
+<p>&copy; 2026 Janarithik Saravanan. All rights reserved.</p>
+<p>Made with <i class="fas fa-heart"></i> and lots of <i class="fas fa-coffee"></i></p>
+</div>
+</div>
+</footer>
+
+</body>
+</html>
